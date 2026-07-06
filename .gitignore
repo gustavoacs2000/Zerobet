@@ -1,0 +1,5 @@
+node_modules
+.next
+.codex-run
+tsconfig.tsbuildinfo
+.env*.local
